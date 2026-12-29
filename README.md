@@ -37,5 +37,5 @@ repo for the real "why a meta-schema, not a GitHub template" rationale.
 
 `main` is protected from the first real commit: PR-required,
 `enforce_admins` on, no force-push, no deletion — this monorepo
-"contains many universes inside" (Victor's own words) and gets the same
+"contains many universes inside" (the owner's own words) and gets the same
 ruthless discipline from day one, not after the first mess.
